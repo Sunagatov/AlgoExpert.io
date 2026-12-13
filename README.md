@@ -56,13 +56,3 @@ make its trade-off clear rather than replacing another approach silently.
 online problem resources; source comments link to individual problems where available.
 
 [Discussion on Telegram](https://t.me/zufarexplainedit).
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
