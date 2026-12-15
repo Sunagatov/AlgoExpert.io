@@ -1,12 +1,31 @@
-# Algorithms & Data Structures
+<div align="center">
+  <h1>Algorithms &amp; Data Structures</h1>
+  <p><strong>🧩 Practise coding interviews by comparing Java solutions to the same problem.</strong></p>
+  <p>
+    <a href="#browse-by-topic">📚 Topics</a> ·
+    <a href="#start-with-one-solution">🚀 Start here</a> ·
+    <a href="#contributing">🤝 Contributing</a> ·
+    <a href="https://github.com/Sunagatov/AlgoExpert.io/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="algorithms/main/java"><img alt="Java" src="https://img.shields.io/badge/Java-B45309?style=flat-square"></a>
+    <a href="algorithms/main/java/dynamic_programming"><img alt="Algorithms" src="https://img.shields.io/badge/Algorithms-106C70?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-Java solutions for practising coding interviews, comparing approaches and reviewing algorithm complexity.
+## 🔁 Compare two approaches
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+| Exercise | First implementation | Alternative | Question to investigate |
+| --- | --- | --- | --- |
+| Fibonacci | [Recursion](algorithms/main/java/recursion/easy/FibonacciWithRecursion.java) | [Dynamic programming](algorithms/main/java/dynamic_programming/easy/FibonacciWithDynamicProgramming.java) | Which intermediate values get computed repeatedly? |
+| Contains Duplicate | [Sorting](algorithms/main/java/arrays/easy/ContainsDuplicateWithSorting.java) | [Hash set](algorithms/main/java/arrays/easy/ContainsDuplicateWithHashsetLength.java) | How do the approaches trade memory for time? |
+
+For the second exercise, try `[4, 2, 4]` and `[4, 2, 1]`. Check the Boolean result and inspect whether the original order changes.
 
 ## Browse by topic
 
